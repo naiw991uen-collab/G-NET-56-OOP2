@@ -1,4 +1,6 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Assignment_OOP_02
 {
@@ -33,6 +35,30 @@ namespace Assignment_OOP_02
 
 
             #endregion
+
+
+            #region Question02 Part01
+
+            //  What is the difference between a field and a property in C#
+            // Field: It represents direct data storage in memory.
+            // It offers no validation for the data.
+            // Exposing it directly breaks encapsulation in OOP.
+            // Property: It provides controlled access to the internal data. 
+            // It can validate data before reading or writing.
+            // It enforces encapsulation.
+
+            //  Can a property contain logic
+            //Yes, absolutely.Properties can contain logic inside their get and set block
+
+
+            //Give an example of a read-only property that returns a calculated value.
+            //Rectangle rectangle = new Rectangle(4.6, 5.5);
+            //Console.WriteLine(rectangle.Area);
+
+
+
+            #endregion
+
         }
     }
 }
