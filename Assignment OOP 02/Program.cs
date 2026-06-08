@@ -77,6 +77,23 @@ namespace Assignment_OOP_02
 
             #endregion
 
+
+            #region Question04 Part01
+            // a) What does the `static` keyword mean on `TotalOrders`?
+            // How is it different from the `Item` field?
+
+            // The `static` keyword means that `TotalOrders` belongs to the class itself rather than to any specific instance (object).
+            // Difference: TotalOrders (Static) has only ONE copy shared across all instances of the class.
+            // Item (Non-static) has a separate, independent copy for each individual object created.
+
+            // b) Can a static method inside `Order` access the `Item` field directly? Why or why not?
+            //No, a static method cannot access the non -static `Item` field directly.
+            // because Static members are loaded before any instance objects are created.
+            // Since a static method executes on the class level,  it doesn't know which specific object's `Item` field it should access
+
+
+            #endregion
+
         }
     }
 }
