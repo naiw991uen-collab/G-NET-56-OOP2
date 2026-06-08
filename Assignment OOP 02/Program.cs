@@ -59,6 +59,24 @@ namespace Assignment_OOP_02
 
             #endregion
 
+
+            #region Question03 Part01
+            // a) What is `this[int index]` called? Explain its purpose.
+            // `this[int index]` called: indexer
+            // Its purpose is to allow instances (objects) of a class to be indexed just like arrays, providing a clean.
+
+            // b) What happens if someone writes `register[10] = "Ali";` ? How would you make the indexer safer?
+            //  if someone writes `register[10] = "Ali" It will throw an "IndexOutOfRangeException" at runtime because the array size is only 5 (indexes 0 to 4)
+            // // To make it safer, add validation inside the get and set accessors to check if the index is within the valid range.
+
+            // c) Can a class have more than one indexer? If yes, give an example of when that would be useful.
+            // Answer: Yes, a class can have multiple indexers through "Indexer Overloading"
+            // Useful Example: A "StudentRegister" class can have one indexer that accepts an 'int' 
+            // and another indexer that accepts a 'string'.
+
+
+            #endregion
+
         }
     }
 }
